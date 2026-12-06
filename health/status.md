@@ -1,13 +1,13 @@
 # Node health status
 
-Last check: 2026-12-05 17:09 CST (2026-12-05 09:09 UTC) by GitHub Actions
+Last check: 2026-12-06 16:56 CST (2026-12-06 08:56 UTC) by GitHub Actions
 
 | Target | Host | Result | Latency | Detail |
 | --- | --- | --- | --- | --- |
-| Cloady US-West (USW1) | xray-node-sb1ilsor-workspace-83goto.cloady.io:443 | OK | 567 ms | HTTP 404 |
-| Cloady US-East (USE1) | xray-node-use1-w8suq6p8-workspace-83goto.cloady.io:443 | OK | 333 ms | HTTP 404 |
-| EdgeTunnel entry | vitao.de5.net:443 | OK | 265 ms | HTTP 200 |
-| Komari panel | komari.vitao.de5.net:443 | OK | 742 ms | HTTP 200 |
-| Home broadband line | home.vitao.de5.net:443 | OK | 322 ms | HTTP 404 |
+| Cloady US-West (USW1) | xray-node-sb1ilsor-workspace-83goto.cloady.io:443 | OK | 394 ms | HTTP 404 |
+| Cloady US-East (USE1) | xray-node-use1-w8suq6p8-workspace-83goto.cloady.io:443 | OK | 352 ms | HTTP 404 |
+| EdgeTunnel entry | vitao.de5.net:443 | OK | 316 ms | HTTP 200 |
+| Komari panel | komari.vitao.de5.net:443 | OK | 699 ms | HTTP 200 |
+| Home broadband line | home.vitao.de5.net:443 | OK | 626 ms | HTTP 404 |
 
 Required targets down: 0
